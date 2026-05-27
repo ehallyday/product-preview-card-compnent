@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-16x16.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital@0;1&display=swap" rel="stylesheet">
+
+
+
+  <title>Frontend | Product preview card component</title>
+
+ 
+  <style>
+
+  body{
+    background-color: hsl(30, 38%, 92%);
+  }
+
+
+ .main-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+
+    
+    height: 90vh;
+
+  } 
+
+  
+
+  .box{
+    width: 250px;
+    height: 400px;
+    font-size: 1em;
+    border-top-right-radius: 8px;
+    border-bottom-right-radius: 8px;
+   
+  }
+
+  #img-cont{
+    height: 400px;
+    width: 250px;
+    border-top-left-radius: 8px;
+    border-bottom-left-radius: 8px;
+  }
+
+  #prod-cont{
+    background-color: hsl(0, 0%, 100%);
+  }
+
+  .perf{
+    font-size: 13px;
+    font-family: 'Montserrat';
+    margin-left: 20px;
+    margin-top: 20px;
+    color: hsl(228, 12%, 48%);
+    letter-spacing: 2.5px;
+    padding: 5px;
+  }
+
+  .pro-name{
+    margin-left: 20px;
+    margin-right: 20px;
+    font-family: 'Fraunces';
+    font-size: 29px;
+    color: hsl(212, 21%, 14%);
+    padding: 1px;
+    margin-top: 0%;
+    margin-bottom: 0%;
+    
+    
+    
+  }
+
+  .p2{
+    margin-left: 20px;
+    margin-right: 20px;
+    padding: 1px;
+    color: hsl(228, 12%, 48%);
+    font-size: 13px;
+    font-family: 'Montserrat';
+    letter-spacing: 0.1px;
+   
+  }
+
+  .pricing{
+    margin-left: 20px;
+    margin-top: 30px;
+   
+  }
+
+  .psp{
+    font-size: x-large;
+    font-weight: 800;
+    font-family: 'Fraunces';
+    color: hsl(158, 36%, 37%);
+  }
+
+  .sp{
+    vertical-align: super;
+    font-size: small;
+    margin-left: 10px;
+    font-family: 'Montserrat';
+    color: hsl(228, 12%, 48%);
+    text-decoration: line-through;
+  }
+
+  .button{
+    height: 45px;
+    width: 75%;
+    margin-left: 25px;
+    margin-right: 40px;
+    margin-top: 20px;
+    padding: 8px;
+    border-radius: 8px;
+    border: none;
+    background-color: hsl(158, 42%, 18%);
+    color: hsl(0, 0%, 100%);
+    font-family: 'Montserrat';
+    font-size: 12px;
+    font-weight: 500;
+    
+  }
+
+  #cart{
+    margin-right: 5%;
+    height: 12px;
+    width: 12px;
+  }
+
+  .button:hover{
+    cursor: pointer;
+  }
+
+
+
+
+
+  @media (max-width:600px) {
+    .main-container{
+      flex-direction: column;
+    }
+    
+    #img-cont{
+       border-bottom-left-radius: 0px;
+       border-top-right-radius: 8px ;
+    }
+
+  }  
+  
+  </style>
+</head>
+<body>
+
+<div class="main-container">
+
+  <!-- image section -->
+
+  <div class="box"> <picture>
+    <source media="(max-width: 600px)" srcset="images/image-product-mobile.jpg">
+    <img src="images/image-product-desktop.jpg" alt="pic" id="img-cont">
+  </picture>
+     
+  </div>
+
+  <!-- product details section -->
+
+  <div class="box" id="prod-cont">
+      <p class="perf">PERFUME</p>
+      <h1 class="pro-name"> Gabrielle Essence Eau De Parfum</h1>
+
+      <p class="p2"> A floral, solar and voluptuous interpretation composed by Olivier Polge, 
+         Perfumer-Creator for the House of CHANEL.</p>
+       <div class="pricing">
+         <span class="psp">$149.99</span>
+         <span class="sp">$169.99</span>
+          
+       </div>
+
+       <button class="button"> <img src="images/icon-cart.svg" alt="" id="cart">
+        Add to Cart</button>
+  </div>
+
+</div>
+
+  
+
+ 
+
+ 
+
+  
+  
+
+  
+
+
+  
+  <!-- <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="#">Your Name Here</a>.
+  </footer> -->
+</body>
+</html>
